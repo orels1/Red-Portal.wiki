@@ -4,6 +4,16 @@ But I thought that it might be useful to highlight some of the more common metho
 
 ***
 
+### Table of contents
+
+- [Schemas](#schemas)
+  - [Repo](#repo)
+  - [Cogs](#cog)
+- [Applications](#applications)
+  - [Search](#search)
+
+***
+
 ## Schemas
 
 But first, let's take at look what data is available for cogs and repos.
