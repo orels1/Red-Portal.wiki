@@ -117,7 +117,7 @@ The most common way to paginate would look like this:
 
 And so on
 
-Search results return the array (list) of cogs
+Search results return the array (list) of [cogs](#cog)
 
 **Search is using the `name`, as well as `description` and `short` fields for matching** (hopefully we'll move to tags in the future)
 
