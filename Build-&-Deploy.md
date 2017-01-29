@@ -8,12 +8,7 @@ Red-Portal is built to be deployed as a docker container, and to be ran on Googl
 
 ### Env Vars
 
-Red-Portal needs 2 env vars on the docker-host machine
-
-**githubToken** - needed to access and parse github data, [more on github tokens here](https://developer.github.com/v3/oauth_authorizations/#create-a-new-authorization)
-
-**mlabUri** - red-portal is configured to interact with mongolab as a MongoDB hosting solution, but you can use any other host, just provide a proper mongo url with basic auth
-If not provided, app will try to connect to a local instance of mongoDB on the default port
+The up-to-date list of ENV vars is [available here](https://github.com/orels1/Red-Portal/wiki/ENV-Vars)
 
 ### Docker
 
@@ -64,4 +59,3 @@ gulp deploy
 ```
 
 Use that and go get some ☕️, it will take a while to finish everything. When the project will be deployed - it will notify you via webhook (or you can see it in console, hooks were setup, so you can build remotely)
-
